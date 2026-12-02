@@ -224,13 +224,18 @@ def GRCDE(
         filter_features: Optional[Sequence[str]] = None,
         use_state_type_filter: bool = False,
         use_normalization: bool = True,
-        baysian_fit: bool = True,
+        baysian_fit: bool = False,
         gen_report: bool = False,
         auto_save: bool = True,
         save_path: str = None
 ):
     """
-    GRCDE with:
+    GRCDE uses equally weighted KDE by default.
+
+    baysian_fit : bool, default False
+        Set True to opt into experimental descriptor-based KDE weighting.
+
+    Features:
       - explicit fallback ladder over feature combinations,
       - minimum sample size criterion,
       - optional Z-score normalization of freq/energy (use_normalization),

@@ -396,7 +396,7 @@ def GRCDE(
         bw: float = 5e-6,
         n_sample: int = 4,
         analyse_mode: bool = False,
-        baysian_fit: bool = True,
+        baysian_fit: bool = False,
         filter_features: Optional[Sequence[str]] = None,
         min_samples: int = 50,
         fallback_ladder: Optional[Sequence[Sequence[str]]] = None,
@@ -406,12 +406,17 @@ def GRCDE(
         save_path: str = None, 
 ):
     """
-    GRCDE for lambda (interstate LVC parameter) with:
+    GRCDE uses equally weighted KDE by default.
+
+    baysian_fit : bool, default False
+        Set True to opt into experimental descriptor-based KDE weighting.
+
+    Features:
 
       - Minimum sample size criterion (min_samples)
       - Explicit fallback ladder over feature combinations (fallback_ladder)
       - Window-based numeric filters for vib_frequency using global std / range
-      - Soft feature-based weighting in KDE (frequency + discrete penalties)
+      - Optional experimental weighting in KDE (frequency + discrete penalties)
       - Optional Z-score normalization of frequencies (use_normalization)
       - Metadata persistence in PyPC_obj.GRCDE_lambda_metadata
 
@@ -949,7 +954,7 @@ if __name__ == "__main__":
         n_sample=16,                                # number of samples drawn from KDE per (ES-pair, VS)
 
         # ---------- Bayesian weighting ----------
-        baysian_fit=True,                           # if True: use soft Bayesian-like weights in KDE
+        baysian_fit=False,                          # default: equal weights; True enables experimental weighting
                                                     # if False: use uniform weights (no Bayesian weighting)
 
         # ---------- Analysis / debugging ----------
