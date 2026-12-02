@@ -1,0 +1,11 @@
+numpy
+sympy
+pandas
+ase
+plams
+tabulate
+matplotlib
+seaborn
+scikit-learn
+orjson
+openpyxl

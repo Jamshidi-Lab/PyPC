@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PyPC"
+version = "0.1.0"
+description = "Python Plasmonic Cavity tools for building linear vibronic coupling Hamiltonians."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name = "Nima Shams"}]
+keywords = ["plasmonics", "vibronic-coupling", "quantum-chemistry", "molecular-dynamics"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+    "ase",
+    "matplotlib",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "plams",
+    "scikit-learn",
+    "seaborn",
+    "sympy",
+    "tabulate",
+    "orjson",
+]
+
+[project.urls]
+Homepage = "https://github.com/Jamshidi-Lab/PyPC"
+Issues = "https://github.com/Jamshidi-Lab/PyPC/issues"
+
+[tool.setuptools]
+include-package-data = true
+package-dir = {PyPC = "."}
+packages = [
+    "PyPC",
+    "PyPC.analysis",
+    "PyPC.core",
+    "PyPC.generator",
+    "PyPC.io",
+    "PyPC.utils",
+]
+
+[tool.setuptools.package-data]
+PyPC = ["data_base/*.csv", "data_base/**/*.csv", "models/*.pkl"]

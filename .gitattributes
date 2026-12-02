@@ -1,0 +1,38 @@
+# ----------------------------
+# Hide non-code files from GitHub language stats
+# ----------------------------
+
+# DIGITAL Command Language (OpenVMS)
+*.com linguist-vendored=true
+*.COM linguist-vendored=true
+
+# TeX / BibTeX
+*.bibtex linguist-vendored=true
+
+# Roff / manpages
+*.7 linguist-vendored=true
+
+# Jupyter notebooks
+*.ipynb linguist-vendored=true
+
+# Data / output files
+*.csv linguist-vendored=true
+*.log linguist-vendored=true
+*.out linguist-vendored=true
+*.pkl linguist-vendored=true
+*.txt linguist-vendored=true
+
+# Misc / generated / scientific formats
+*.2jsonout linguist-vendored=true
+*.densities linguist-vendored=true
+*.densitiesinfo linguist-vendored=true
+*.gbw linguist-vendored=true
+*.hess linguist-vendored=true
+*.in linguist-vendored=true
+*.inp linguist-vendored=true
+*.op linguist-vendored=true
+*.xyz linguist-vendored=true
+
+# System junk
+.DS_Store linguist-vendored=true
+

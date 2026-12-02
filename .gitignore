@@ -1,0 +1,18 @@
+
+# Python internals
+__pycache__/
+PyPC.egg-info
+
+# ORCA
+*.cis
+*.json
+
+# AMS
+*.rkf
+
+# Gaussian
+*.chk
+*.fchk
+
+# Personal Directories
+closet
