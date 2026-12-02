@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Python Plasmonic Cavity tools for building linear vibronic coupling Hamiltonians."
 readme = "README.md"
 requires-python = ">=3.8"
-authors = [{name = "Nima Shams"}]
+authors = [{name = "Mohammad Shams"}]
 keywords = ["plasmonics", "vibronic-coupling", "quantum-chemistry", "molecular-dynamics"]
 classifiers = [
     "Development Status :: 3 - Alpha",
