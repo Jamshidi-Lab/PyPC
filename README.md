@@ -200,7 +200,15 @@ Operator(
 - `ss_benchmark_job.ipynb` – benchmarking on pyrazine using pre-generated pickles.
 
 ## Citing
-If you use PyPC, please cite the accompanying manuscript and supporting information: `Manuscript.pdf` and `Supporting-Information.pdf`.
+If you use PyPC in your research, please cite the software using [CITATION.cff](CITATION.cff).
+
+## Credits
+PyPC was developed by Mohammad Shams under the supervision of Zahra Jamshidi.
+
+## License
+The PyPC source code is licensed under the GNU General Public License, version 3 or any later version (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for the full text.
+
+License terms for the datasets in `data_base/` and the pretrained models in `models/` are pending.
 
 ## Contributing
 Issues and pull requests are welcome. Please share a minimal example if you encounter parsing or unit-handling edge cases.

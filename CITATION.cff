@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Please cite PyPC if you use it in your research.
+title: PyPC
+type: software
+authors:
+  - given-names: Mohammad
+    family-names: Shams
+repository-code: https://github.com/Jamshidi-Lab/PyPC
